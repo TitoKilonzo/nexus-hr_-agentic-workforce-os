@@ -1,9 +1,5 @@
 # Nexus HR - Agentic Workforce OS
 
-<div align="center">
-<img width="1200" height="475" alt="Nexus HR Banner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
-
 ## Overview
 
 Nexus HR is an autonomous AI-powered Human Resources Operating System that orchestrates the entire workforce lifecycle. Built with React, TypeScript, and Appwrite, it features intelligent candidate ranking, automated onboarding sequences, and real-time employee support through neural networks.
